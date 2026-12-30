@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/martinfrancois/outlook-to-imap/compare/v3.0.0...v3.0.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency org.jdbi:jdbi3-core to v3.56.0 ([#103](https://github.com/martinfrancois/outlook-to-imap/issues/103)) ([72f6d68](https://github.com/martinfrancois/outlook-to-imap/commit/72f6d68cda9e5c06b184a980889b69321e9fa018))
+
 ## [3.0.0](https://github.com/martinfrancois/outlook-to-imap/compare/v2.0.0...v3.0.0) (2026-12-26)
 
 
